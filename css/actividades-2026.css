@@ -1,0 +1,110 @@
+/* Actividades 2026: página del año y páginas de evento, con el diseño del sitio
+   (Verdana, rojo #e51a1a, amarillo #FFDB58 y fondo #f2f2f2, como Actividades 2025).
+   Todas las clases llevan el prefijo "a26" para no chocar con el resto del sitio. */
+:where(.a26-cuerpo, .a26-cuerpo *) { margin: 0; padding: 0; box-sizing: border-box; }
+.a26, .a26 * { box-sizing: border-box; }
+.a26 {
+  --rojo: #e51a1a; --amarillo: #FFDB58; --gris: #f2f2f2; --linea: #d8d2d2; --tinta: #222;
+  font-family: verdana, sans-serif; font-size: 1rem; line-height: 1.7; color: var(--tinta); background: var(--gris);
+}
+.a26-cuerpo { margin: 0; font-family: verdana, sans-serif; background: var(--gris); overflow-x: hidden; }
+.a26 h1, .a26 h2, .a26 h3, .a26 p, .a26 figure, .a26 ol { margin: 0; padding: 0; }
+.a26 h1, .a26 h2 { font-family: verdana, sans-serif; font-weight: 700; text-transform: uppercase; text-wrap: balance; }
+.a26 img { display: block; }
+.a26 a:not(.btn) { color: var(--rojo); text-decoration: none; }
+.a26 a:not(.btn):hover { text-decoration: underline; }
+.a26 :focus-visible { outline: 3px solid var(--amarillo); outline-offset: 3px; }
+
+/* Encabezado rojo, igual al de Actividades 2025 */
+.a26-entrada, .a26-ficha { background: var(--rojo); color: #fff; text-align: center; padding: 120px 20px 40px; }
+.a26-entrada h1, .a26-ficha h1 { font-size: 2.5rem; line-height: 1.25; color: #fff; max-width: 1000px; margin: 0 auto; }
+.a26-entrada p, .a26-ficha p { max-width: 800px; margin: 20px auto 0; font-size: 1.1rem; line-height: 1.8; }
+.a26 .a26-volver { margin-bottom: 1rem; font-weight: 700; }
+.a26 .a26-volver::before { content: "← "; }
+.a26-ficha__dato { font-weight: 700; color: var(--amarillo); }
+
+/* El año: cada evento en una tarjeta de Bootstrap (.card) */
+.a26-evento { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1.5rem 3rem; padding: 2.5rem; border-radius: .75rem; }
+.a26-fecha { color: var(--rojo); line-height: 1.15; text-align: right; }
+.a26-fecha b { display: block; font-size: 3rem; }
+.a26-fecha b.a26-larga { font-size: 2.2rem; }
+.a26-fecha b.a26-media { font-size: 1.6rem; }
+.a26-fecha span { display: block; margin-top: .35rem; font-size: 1rem; font-weight: 700; text-transform: uppercase; }
+.a26-evento h2 { font-size: 1.7rem; line-height: 1.3; color: var(--rojo); }
+.a26-lugar { margin-top: .5rem !important; font-weight: 700; color: #555; }
+.a26-texto p { max-width: 70ch; margin-top: 1rem; }
+.a26-mas { margin-top: 1.4rem !important; }
+.a26-mas .btn, .a26-pasos .btn { font-weight: 700; text-transform: uppercase; }
+
+/* Fila de fotos: cada una crece según su proporción y todas quedan a la misma altura */
+.a26-fila { display: flex; gap: 12px; margin-top: 2rem; max-width: 1040px; }
+.a26-fila > a { flex: var(--p) 1 0; min-width: 0; }
+.a26-fila img { width: 100%; height: auto; border-radius: .5rem; box-shadow: 0 4px 10px rgba(0, 0, 0, .25); }
+.a26-galeria img { width: 100%; height: auto; }
+.a26-fila--alta { max-width: 880px; }
+.a26-fila--una { max-width: 520px; }
+.a26-con-video { display: grid; grid-template-columns: minmax(0, 1fr) 350px; gap: 3rem; align-items: start; }
+
+/* Publicaciones embebidas */
+.a26-redes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.5rem; align-items: start; margin-top: 2rem; max-width: 1120px; }
+.a26-red { width: 100%; max-width: 400px; }
+.a26-red--ancha { max-width: none; grid-column: 1 / -1; }
+.a26-red iframe { display: block; width: 100%; border: 0; background: #fff; box-shadow: 0 4px 10px rgba(0, 0, 0, .25); }
+.a26-red .instagram-media { width: 100% !important; min-width: 0 !important; max-width: 400px !important; margin: 0 !important; padding: 1.25rem; border: 1px solid var(--linea); background: #fff; }
+.a26-red--tt iframe { aspect-ratio: 9 / 16; }
+.a26-red--fb iframe { height: 730px; max-width: 350px; }
+.a26-red--fv iframe, .a26-red--yt iframe { aspect-ratio: 16 / 9; }
+.a26-red--gd iframe { height: min(80vh, 760px); }
+.a26-red figcaption { margin-top: .6rem; font-size: .9rem; color: #555; }
+
+/* Página de evento */
+.a26-seccion { padding-top: 60px; }
+.a26-seccion > h2 { font-size: 2rem; color: var(--rojo); text-align: center; }
+.a26-galeria { columns: 4 250px; column-gap: 12px; margin-top: 2rem; }
+.a26-galeria button { display: block; width: 100%; margin: 0 0 12px; padding: 0; border: 0; background: #fff; cursor: zoom-in; break-inside: avoid; transition: transform .2s, box-shadow .2s; }
+.a26-galeria button:hover { transform: translateY(-3px); box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .2) !important; }
+.a26-programa { margin: 2rem auto 0 !important; max-width: 860px; list-style: none; }
+.a26-programa { border-radius: .75rem; overflow: hidden; }
+.a26-programa li { display: grid; grid-template-columns: 12rem 10rem 1fr; gap: .25rem 1.5rem; }
+.a26-programa b { color: var(--rojo); }
+.a26-pasos { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-top: 60px; padding-bottom: 80px; }
+.a26-pasos a:last-child { margin-left: auto; text-align: right; }
+
+/* Visor de fotos */
+.a26-visor { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(0, 0, 0, .94); color: #fff; }
+.a26-visor[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.a26-visor img { width: 100%; height: 100%; object-fit: contain; padding: 0 4.5rem; }
+.a26-visor p { padding: .9rem 1.5rem 1.3rem; text-align: center; font-family: verdana, sans-serif; }
+.a26-visor .btn { min-width: 48px; min-height: 48px; font-weight: 700; }
+.a26-visor__cerrar { justify-self: end; margin: .75rem; padding: 0 1.2rem; }
+.a26-visor__antes, .a26-visor__despues { position: absolute; top: 50%; font-size: 1.6rem !important; transform: translateY(-50%); }
+.a26-visor__antes { left: .6rem; } .a26-visor__despues { right: .6rem; }
+
+@media (max-width: 1100px) {
+  .a26-con-video { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 800px) {
+  .a26-entrada, .a26-ficha { padding: 100px 16px 32px; }
+  .a26-entrada h1, .a26-ficha h1 { font-size: 1.7rem; }
+  .a26-entrada p, .a26-ficha p { font-size: 1rem; }
+  .a26-evento { grid-template-columns: minmax(0, 1fr); gap: .75rem; padding: 1.5rem; }
+  .a26-fecha { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 .6rem; text-align: left; }
+  .a26-fecha b, .a26-fecha b.a26-larga, .a26-fecha b.a26-media { font-size: 1.8rem; }
+  .a26-evento h2 { font-size: 1.35rem; }
+  .a26-seccion > h2 { font-size: 1.5rem; }
+  .a26-fila { flex-wrap: wrap; gap: 8px; }
+  .a26-fila > a { flex-basis: calc(var(--p) * 26vw); }
+  .a26-galeria { columns: 2; column-gap: 8px; }
+  .a26-galeria button { margin-bottom: 8px; }
+  .a26-programa li { grid-template-columns: 1fr; }
+  .a26-visor img { padding: 0; }
+  .a26-visor__antes, .a26-visor__despues { top: auto; bottom: 4.6rem; transform: none; }
+}
+
+/* Reseña de las galerías de años anteriores */
+.a26-resena p { max-width: 800px; margin: 1.5rem auto 0; }
+
+/* Colores de la fundación para los botones de Bootstrap */
+.a26 .btn-danger { --bs-btn-bg: #e51a1a; --bs-btn-border-color: #e51a1a; --bs-btn-hover-bg: #c21414; --bs-btn-hover-border-color: #c21414; --bs-btn-active-bg: #a81111; --bs-btn-active-border-color: #a81111; }
+.a26 .btn-outline-danger { --bs-btn-color: #e51a1a; --bs-btn-border-color: #e51a1a; --bs-btn-hover-bg: #e51a1a; --bs-btn-hover-border-color: #e51a1a; --bs-btn-active-bg: #c21414; --bs-btn-active-border-color: #c21414; }
+.a26 .btn-warning { --bs-btn-bg: #FFDB58; --bs-btn-border-color: #FFDB58; --bs-btn-color: #e51a1a; --bs-btn-hover-bg: #fff; --bs-btn-hover-border-color: #fff; --bs-btn-hover-color: #e51a1a; }

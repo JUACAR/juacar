@@ -349,14 +349,15 @@ hr{
 
   .contenido .video-padre {
     margin: auto;
-    width: 60%;
+    width: 100%;
   }
 
   .video {
     display: block;
     margin-top: 10px;
-    height: 20%;
-    max-width: 250px;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
   }
 }
 
