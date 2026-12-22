@@ -71,7 +71,8 @@ header nav ul li.active ul {
 
 header nav ul li ul li {
     display: block;
-    width: 235px;
+    min-width: 235px;
+    white-space: nowrap;
 }
 
 header nav ul li a {

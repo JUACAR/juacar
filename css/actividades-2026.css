@@ -63,6 +63,10 @@
 .a26-galeria { columns: 4 250px; column-gap: 12px; margin-top: 2rem; }
 .a26-galeria button { display: block; width: 100%; margin: 0 0 12px; padding: 0; border: 0; background: #fff; cursor: zoom-in; break-inside: avoid; transition: transform .2s, box-shadow .2s; }
 .a26-galeria button:hover { transform: translateY(-3px); box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .2) !important; }
+.a26-videos { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 1.5rem; margin-top: 2rem; }
+.a26-videos figure { max-width: 100%; }
+.a26-videos video { display: block; width: auto; max-width: 100%; height: auto; max-height: 420px; border-radius: .5rem; background: #000; box-shadow: 0 4px 10px rgba(0, 0, 0, .25); }
+.a26-videos figcaption { margin-top: .6rem; font-size: .9rem; color: #555; text-align: center; }
 .a26-programa { margin: 2rem auto 0 !important; max-width: 860px; list-style: none; }
 .a26-programa { border-radius: .75rem; overflow: hidden; }
 .a26-programa li { display: grid; grid-template-columns: 12rem 10rem 1fr; gap: .25rem 1.5rem; }

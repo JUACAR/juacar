@@ -12,210 +12,12 @@
   <title>Fundación Danza Juacar</title>
   <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" />
   <link rel="stylesheet" href="css/header-footer.css" />
-  <link rel="stylesheet" href="css/estilo.css" />
   <link rel="shortcut icon" href="img/danza.ico" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <meta name="google-site-verification" content="0aMeurfSzw-XaC8Ch-YJuqTlVsp9fyt53p3bB4qv40A" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-
-  <style>
-    /* Estilos generales para el carousel */
-    .carousel-inner {
-      border-radius: 8px;
-    }
-
-    .carousel-item {
-      height: 450px;
-    }
-
-    .iframe-container {
-      width: 100%;
-      height: 400px;
-      display: flex;
-      justify-content: center;
-      overflow: hidden;
-    }
-
-    .iframe-container img {
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .carousel-item iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-    }
-
-    .carousel-caption {
-      background-color: rgba(0, 0, 0, 0.7);
-      border-radius: 8px;
-      padding: 10px;
-    }
-
-    .titulo {
-      display: flex;
-      flex-direction: row;
-      align-items: center;
-      justify-content: space-between;
-      padding: 4rem;
-      border-radius: 10px;
-      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.6);
-    }
-
-    .titulo-content {
-      padding: 2rem;
-      max-width: 800px;
-      margin-bottom: 2rem;
-      text-align: center;
-      width: 45% !important;
-      background-color: rgb(177, 177, 177, .9);
-      text-shadow: 4px 4px 12px rgba(0, 0, 0, 0.6);
-    }
-
-    .titulo-content h2 {
-      font-size: 2.5rem;
-      color: #fafafa;
-      margin-bottom: 1rem;
-    }
-
-    .titulo-content p {
-      font-size: 1rem;
-      line-height: 1.6;
-      color: #fafafa;
-    }
-
-    .wrapper {
-        max-width: 1100px;
-        width: 50%;
-        position: relative;
-    }
-
-    .wrapper i {
-      height: 50px;
-      width: 50px;
-      background: #E51A1A;
-      text-align: center;
-      line-height: 50px;
-      border-radius: 50%;
-      cursor: pointer;
-      position: absolute;
-      top: 50%;
-      font-size: 1.25rem;
-      transform: translateY(-50%);
-      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.23);
-      z-index: 100;
-    }
-
-    .wrapper i:first-child {
-      left: -22px;
-    }
-
-    .wrapper i:last-child {
-      right: -22px;
-    }
-
-    .wrapper .carousel {
-      display: grid;
-      grid-auto-flow: column;
-      grid-auto-columns: calc((100% / 3) - 12px);
-      gap: 16px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      scroll-behavior: smooth;
-      scrollbar-width: 0;
-    }
-
-    .carousel::-webkit-scrollbar {
-      display: none;
-    }
-
-    .carousel .card {
-      scroll-snap-align: start;
-      height: 450px;
-      list-style: none;
-      background: #fff;
-      border-radius: 8px;
-      display: flex;
-      cursor: pointer;
-      padding-bottom: 15px;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-    }
-
-    .card iframe {
-      width: 100%;
-      height: 380px;
-      border: none;
-    }
-
-    .card .card-body {
-      padding: 10px;
-      font-size: .8rem;
-      text-align: justify;
-      height: 80px;
-    }
-
-    .card-body {
-      color: #000;
-    }
-
-    @media screen and (max-width: 1200px) {
-      .wrapper .carousel {
-        grid-auto-columns: calc(50% - 8px);
-      }
-
-      .titulo {
-        display: flex;
-        flex-direction: column;
-        padding-right: 0;
-        padding-left: 0;
-      }
-
-      .titulo-content {
-        width: 100% !important;
-      }
-
-      .wrapper {
-        max-width: 100%;
-        width: 100%;
-        position: relative;
-      }
-    }
-
-    @media screen and (max-width: 600px) {
-      .wrapper .carousel {
-        grid-auto-columns: 100%;
-      }
-
-      .titulo {
-        display: flex;
-        flex-direction: column;
-      }
-
-      .wrapper {
-        max-width: 100%;
-        width: 100%;
-        position: relative;
-      }
-    }
-
-    .carousel.no-transition {
-      scroll-behavior: auto;
-    }
-
-    .carousel.dragging {
-      scroll-snap-type: none;
-      scroll-behavior: auto;
-    }
-
-    .carousel.dragging .card {
-      cursor: grab;
-      user-select: none;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700&family=Shrikhand&display=swap" />
+  <link rel="stylesheet" href="css/inicio.css" />
 </head>
 
 <body>
@@ -259,165 +61,105 @@
 
   </header>
 
+  <main class="inicio">
+    <section class="portada">
+      <div class="portada__fila ancho">
+        <div>
+          <h1>La danza como opción de vida</h1>
+          <p>Danza Juacar es una escuela de danza en Riohacha, La Guajira, para niñas, niños y jóvenes desde los 3 años.</p>
+          <div class="botones">
+            <a class="boton boton--lleno" href="html/actividades-2026.html">Ver actividades 2026</a>
+            <a class="boton boton--linea" href="html/contactanos.html" style="color:#fff">Contáctenos</a>
+          </div>
+        </div>
+        <div class="pollera">
+          <svg viewBox="0 0 600 600" aria-hidden="true"><g><path fill="#f9c846" d="M582.0 300.0A30.7 30.7 0 0 1 575.8 358.6A30.7 30.7 0 0 1 557.6 414.7A30.7 30.7 0 0 1 528.1 465.8A30.7 30.7 0 0 1 488.7 509.6A30.7 30.7 0 0 1 441.0 544.2A30.7 30.7 0 0 1 387.1 568.2A30.7 30.7 0 0 1 329.5 580.5A30.7 30.7 0 0 1 270.5 580.5A30.7 30.7 0 0 1 212.9 568.2A30.7 30.7 0 0 1 159.0 544.2A30.7 30.7 0 0 1 111.3 509.6A30.7 30.7 0 0 1 71.9 465.8A30.7 30.7 0 0 1 42.4 414.7A30.7 30.7 0 0 1 24.2 358.6A30.7 30.7 0 0 1 18.0 300.0A30.7 30.7 0 0 1 24.2 241.4A30.7 30.7 0 0 1 42.4 185.3A30.7 30.7 0 0 1 71.9 134.2A30.7 30.7 0 0 1 111.3 90.4A30.7 30.7 0 0 1 159.0 55.8A30.7 30.7 0 0 1 212.9 31.8A30.7 30.7 0 0 1 270.5 19.5A30.7 30.7 0 0 1 329.5 19.5A30.7 30.7 0 0 1 387.1 31.8A30.7 30.7 0 0 1 441.0 55.8A30.7 30.7 0 0 1 488.7 90.4A30.7 30.7 0 0 1 528.1 134.2A30.7 30.7 0 0 1 557.6 185.3A30.7 30.7 0 0 1 575.8 241.4A30.7 30.7 0 0 1 582.0 300.0Z"/></g><g><path fill="#24398f" d="M560.6 327.4A28.5 28.5 0 0 1 549.2 381.0A28.5 28.5 0 0 1 526.9 431.0A28.5 28.5 0 0 1 494.7 475.3A28.5 28.5 0 0 1 454.0 512.0A28.5 28.5 0 0 1 406.6 539.3A28.5 28.5 0 0 1 354.5 556.3A28.5 28.5 0 0 1 300.0 562.0A28.5 28.5 0 0 1 245.5 556.3A28.5 28.5 0 0 1 193.4 539.3A28.5 28.5 0 0 1 146.0 512.0A28.5 28.5 0 0 1 105.3 475.3A28.5 28.5 0 0 1 73.1 431.0A28.5 28.5 0 0 1 50.8 381.0A28.5 28.5 0 0 1 39.4 327.4A28.5 28.5 0 0 1 39.4 272.6A28.5 28.5 0 0 1 50.8 219.0A28.5 28.5 0 0 1 73.1 169.0A28.5 28.5 0 0 1 105.3 124.7A28.5 28.5 0 0 1 146.0 88.0A28.5 28.5 0 0 1 193.4 60.7A28.5 28.5 0 0 1 245.5 43.7A28.5 28.5 0 0 1 300.0 38.0A28.5 28.5 0 0 1 354.5 43.7A28.5 28.5 0 0 1 406.6 60.7A28.5 28.5 0 0 1 454.0 88.0A28.5 28.5 0 0 1 494.7 124.7A28.5 28.5 0 0 1 526.9 169.0A28.5 28.5 0 0 1 549.2 219.0A28.5 28.5 0 0 1 560.6 272.6A28.5 28.5 0 0 1 560.6 327.4Z"/></g><g><path fill="#fff" d="M543.0 300.0A26.4 26.4 0 0 1 537.7 350.5A26.4 26.4 0 0 1 522.0 398.8A26.4 26.4 0 0 1 496.6 442.8A26.4 26.4 0 0 1 462.6 480.6A26.4 26.4 0 0 1 421.5 510.4A26.4 26.4 0 0 1 375.1 531.1A26.4 26.4 0 0 1 325.4 541.7A26.4 26.4 0 0 1 274.6 541.7A26.4 26.4 0 0 1 224.9 531.1A26.4 26.4 0 0 1 178.5 510.4A26.4 26.4 0 0 1 137.4 480.6A26.4 26.4 0 0 1 103.4 442.8A26.4 26.4 0 0 1 78.0 398.8A26.4 26.4 0 0 1 62.3 350.5A26.4 26.4 0 0 1 57.0 300.0A26.4 26.4 0 0 1 62.3 249.5A26.4 26.4 0 0 1 78.0 201.2A26.4 26.4 0 0 1 103.4 157.2A26.4 26.4 0 0 1 137.4 119.4A26.4 26.4 0 0 1 178.5 89.6A26.4 26.4 0 0 1 224.9 68.9A26.4 26.4 0 0 1 274.6 58.3A26.4 26.4 0 0 1 325.4 58.3A26.4 26.4 0 0 1 375.1 68.9A26.4 26.4 0 0 1 421.5 89.6A26.4 26.4 0 0 1 462.6 119.4A26.4 26.4 0 0 1 496.6 157.2A26.4 26.4 0 0 1 522.0 201.2A26.4 26.4 0 0 1 537.7 249.5A26.4 26.4 0 0 1 543.0 300.0Z"/></g><g><path fill="#9c1018" d="M522.8 323.4A24.4 24.4 0 0 1 513.0 369.2A24.4 24.4 0 0 1 494.0 412.0A24.4 24.4 0 0 1 466.5 449.9A24.4 24.4 0 0 1 431.7 481.2A24.4 24.4 0 0 1 391.1 504.6A24.4 24.4 0 0 1 346.6 519.1A24.4 24.4 0 0 1 300.0 524.0A24.4 24.4 0 0 1 253.4 519.1A24.4 24.4 0 0 1 208.9 504.6A24.4 24.4 0 0 1 168.3 481.2A24.4 24.4 0 0 1 133.5 449.9A24.4 24.4 0 0 1 106.0 412.0A24.4 24.4 0 0 1 87.0 369.2A24.4 24.4 0 0 1 77.2 323.4A24.4 24.4 0 0 1 77.2 276.6A24.4 24.4 0 0 1 87.0 230.8A24.4 24.4 0 0 1 106.0 188.0A24.4 24.4 0 0 1 133.5 150.1A24.4 24.4 0 0 1 168.3 118.8A24.4 24.4 0 0 1 208.9 95.4A24.4 24.4 0 0 1 253.4 80.9A24.4 24.4 0 0 1 300.0 76.0A24.4 24.4 0 0 1 346.6 80.9A24.4 24.4 0 0 1 391.1 95.4A24.4 24.4 0 0 1 431.7 118.8A24.4 24.4 0 0 1 466.5 150.1A24.4 24.4 0 0 1 494.0 188.0A24.4 24.4 0 0 1 513.0 230.8A24.4 24.4 0 0 1 522.8 276.6A24.4 24.4 0 0 1 522.8 323.4Z"/></g></svg>
+          <img src="img/juacar-2026/septiembre-festival-itinerante/40.webp" width="960" height="1280" alt="Bailarina de Danza Juacar con la pollera roja totalmente abierta" fetchpriority="high">
+        </div>
+      </div>
+    </section>
 
-
-  <!--Imagen y título-->
-  <div class="bienvenida">
-    <div class="titulo">
-      <div class="titulo-content">
+    <section class="anio ancho">
+      <div class="anio__intro">
         <h2>Danza Juacar en 2026</h2>
-        <p>De marzo a noviembre, la Fundación Danza Juacar y la maestra Carmen Ibarra Campo participaron en once encuentros de danza y cultura en La Guajira, Bogotá y Cundinamarca: el XXIX Festival Internacional de Danza Itinerante por La Guajira, el IX Congreso Internacional de Danza, el circuito de festivales DLFest y más.</p>
-      </div>
-      <!-- Carrusel Infinito -->
-      <div class="wrapper">
-        <i id="left" class="fas fa-angle-left"></i>
-        <ul class="carousel">
-          <!-- Los items del carrusel se generarán dinámicamente con JavaScript -->
-        </ul>
-        <i id="right" class="fas fa-angle-right"></i>
-      </div>
-    </div>
-    <!-- Carrusel de Bootstrap -->
-    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
-      <div class="carousel-indicators">
-        <!-- Indicadores generados dinámicamente con JavaScript -->
-      </div>
-      <div class="carousel-inner">
-        <!-- Items del carrusel generados dinámicamente con JavaScript -->
-      </div>
-      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Anterior</span>
-      </button>
-      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Siguiente</span>
-      </button>
-    </div>
-  </div>
-
-
-
-  <main class="contenedor">
-
-    <!--Slider de novedades-->
-    <!--Contenido -->
-    <div class="contenido-padre">
-      <div class="contenido">
-        <br />
-        <br />
-        <br />
-        <h2 class="textos-ritmo">LA DANZA COMO OPCIÓN DE VIDA</h2>
-        <p class="textos-contenido">
-          <br />
-          <strong>JUACAR es una institución privada sin ánimo de lucro, con NIT 900047563-2 y sede en Riohacha, La Guajira (Colombia), Suramérica.</strong>
-
-
-        </p>
-        <div class="video-padre"> 
-	    
-	    
-            <iframe class="video" src="https://www.youtube-nocookie.com/embed/3ypYgyNz6ZM" width="560" height="314" title="Pilón riohachero, muestra pedagógica de Danza Juacar" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-            
-        </div>
-        <br />
-        <br />
-
-      </div>
-    </div>
-    <div class="lineas">
-      <p class="lineas-titulo">OFRECE LOS SERVICIOS</p>
-      <br />
-      <br />
-      <p class="lineas-contenido">FORMACIÓN EN DANZAS FOLCLORICAS NACIONALES E INTERNACIONALES, GIMNASIA (RITMICA Y
-        OLIMPICA).
-        <br />
-        <br />
-
-        PRINCIPIO DE BALLET Y DANZA CONTEMPORÁNEA, ORGANIZACIÓN Y MONTAJES DE COREOGRAFÍAS.
-      </p>
-      <!-- <div class="read-more"><a href="html/juacar.html">
-          <p>MÁS INFORMACIÓN</p>
-        </a></div> -->
-    </div>
-    <br />
-    <div class="contenedor-img">
-      <div class="imgs">
-        <div class="img1">
-          <div class="people1">
-            <img src="https://i.ibb.co/d7n0mZ7/Carmen-Ibarra-Campo.jpg">
-            <p class="textositmo">Talleres</p>
-          </div>
-        </div>
-        <br />
-        <div class="img2">
-          <div class="people2">
-            <img src="https://i.ibb.co/qmGF3Mw/Grupo-de-danza-infantil-Juacar.jpg">
-            <p class="textositmo">Actividades y creaciones</p>
-          </div>
-        </div>
-        <br />
-        <div class="img3">
-          <div class="people3">
-            <img src="https://i.ibb.co/zQ2XZL0/Juacar-Juvenil.jpg">
-
-            <p class="textositmo">Academia Juacar</p>
-          </div>
+        <p>De marzo a noviembre, la Fundación Danza Juacar y la maestra Carmen Ibarra Campo participaron en diez encuentros de danza y cultura en La Guajira, Bogotá y Cundinamarca.</p>
+        <img src="img/juacar-2026/septiembre-festival-itinerante/60.webp" width="960" height="1280" alt="Tres artistas con sus polleras y la bandera de Venezuela en Manaure" loading="lazy">
+        <div class="botones">
+          <a class="boton boton--lleno" href="html/actividades-2026.html">Ver actividades 2026</a>
+          <a class="boton boton--linea" href="html/actividades-2025.html">Ver actividades 2025</a>
         </div>
       </div>
-    </div>
+      <ol class="agenda">
+        <li><a href="html/actividades2026/marzo-conversatorio-gary-julio-escudero.html"><span class="fecha">5 de marzo</span><span><strong>Conversatorio sobre Gary Julio Escudero</strong><small>Casa del Libro Total, Riohacha</small></span><img src="img/juacar-2026/marzo-conversatorio-gary-julio-escudero/01-s.webp" width="68" height="68" alt="" loading="lazy"></a></li>
+        <li><a href="html/actividades2026/mayo-congreso-educacion-artistica.html"><span class="fecha">13 al 15 de mayo</span><span><strong>Congreso Iberoamericano de Educación Artística</strong><small>Centro Nacional de las Artes, Bogotá</small></span><img src="img/juacar-2026/mayo-congreso-educacion-artistica/02-s.webp" width="68" height="68" alt="" loading="lazy"></a></li>
+        <li><a href="html/actividades2026/mayo-fundacion-nueva-vida.html"><span class="fecha">16 de mayo</span><span><strong>Fundación Nueva Vida</strong><small>Bogotá</small></span><img src="img/juacar-2026/mayo-fundacion-nueva-vida/01-s.webp" width="68" height="68" alt="" loading="lazy"></a></li>
+        <li><a href="html/actividades2026/septiembre-banquete-literario.html"><span class="fecha">3 de septiembre</span><span><strong>Banquete Literario y Encuentro de Escritores</strong><small>Hotel Del Mar Vendrá, Manaure</small></span><img src="img/juacar-2026/septiembre-banquete-literario/02-s.webp" width="68" height="68" alt="" loading="lazy"></a></li>
+        <li><a href="html/actividades2026/septiembre-festival-itinerante.html"><span class="fecha">28 de septiembre al 2 de octubre</span><span><strong>XXIX Festival Internacional de Danza Itinerante por La Guajira</strong><small>Riohacha, Aujero, Mayapo y Manaure</small></span><img src="img/juacar-2026/septiembre-festival-itinerante/56-s.webp" width="68" height="68" alt="" loading="lazy"></a></li>
+        <li><a href="html/actividades2026/octubre-circuito-dlfest.html"><span class="fecha">2 al 11 de octubre</span><span><strong>Circuito de festivales DLFest</strong><small>Dibulla, El Molino, Barrancas, Urumita y Villanueva</small></span><img src="img/juacar-2026/octubre-circuito-dlfest/08-s.webp" width="68" height="68" alt="" loading="lazy"></a></li>
+        <li><a href="html/actividades2026/octubre-congreso-internacional-danza.html"><span class="fecha">9 y 10 de octubre</span><span><strong>IX Congreso Internacional de Danza</strong><small>El Molino y Villanueva</small></span><img src="img/juacar-2026/octubre-congreso-internacional-danza/01-s.webp" width="68" height="68" alt="" loading="lazy"></a></li>
+        <li><a href="html/actividades2026/octubre-convencion-sumerce-folklore.html"><span class="fecha">24 y 25 de octubre</span><span><strong>Convención Sumercé Folklore</strong><small>Facatativá, Cundinamarca</small></span><img src="img/juacar-2026/octubre-convencion-sumerce-folklore/01-s.webp" width="68" height="68" alt="" loading="lazy"></a></li>
+        <li><a href="html/actividades2026/noviembre-encuentro-torbellino.html"><span class="fecha">6 al 8 de noviembre</span><span><strong>Primer Encuentro Pedagógico del Torbellino Cundinamarqués</strong><small>Tenjo, Cundinamarca</small></span><img src="img/juacar-2026/noviembre-encuentro-torbellino/01-s.webp" width="68" height="68" alt="" loading="lazy"></a></li>
+        <li><a href="html/actividades2026/gala-danza-libre.html"><span class="fecha">Gala 2026</span><span><strong>Gala de Danza Libre</strong></span><img src="img/juacar-2026/gala-danza-libre/02-s.webp" width="68" height="68" alt="" loading="lazy"></a></li>
+      </ol>
+    </section>
 
-    <div class="novedades">
+    <section class="ensena">
+      <div class="ancho">
+        <div class="ensena__fila">
+          <h2>Lo que se aprende en Juacar</h2>
+          <ul>
+            <li>Danzas folclóricas nacionales e internacionales</li>
+            <li>Gimnasia rítmica y olímpica</li>
+            <li>Principios de ballet y danza contemporánea</li>
+            <li>Organización y montaje de coreografías</li>
+          </ul>
+        </div>
+        <div class="fotos">
+          <figure><img src="https://i.ibb.co/zQ2XZL0/Juacar-Juvenil.jpg" alt="Bailarinas del grupo juvenil con polleras naranjas" loading="lazy"><figcaption>Academia Juacar</figcaption></figure>
+          <figure><img src="https://i.ibb.co/d7n0mZ7/Carmen-Ibarra-Campo.jpg" alt="Bailarina con traje rosado de volantes en el escenario" loading="lazy"><figcaption>Talleres</figcaption></figure>
+          <figure><img src="https://i.ibb.co/qmGF3Mw/Grupo-de-danza-infantil-Juacar.jpg" alt="Grupo infantil de Danza Juacar en el escenario" loading="lazy"><figcaption>Actividades y creaciones</figcaption></figure>
+        </div>
+      </div>
+    </section>
 
-    </div>
+    <section class="pilon ancho">
+      <iframe src="https://www.youtube-nocookie.com/embed/3ypYgyNz6ZM" title="Pilón riohachero, muestra pedagógica de Danza Juacar" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      <div>
+        <h2>Pilón riohachero</h2>
+        <p>Muestra pedagógica de Danza Juacar, institución privada sin ánimo de lucro con sede en Riohacha, La Guajira. NIT 900047563-2.</p>
+        <div class="botones"><a class="boton boton--linea" href="html/historia.html" style="color:var(--rojo)">Conocer la historia</a></div>
+      </div>
+    </section>
+
+    <section class="redes-inicio">
+      <div class="ancho">
+        <h2>En Instagram</h2>
+        <div class="publicaciones">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Db_sWT0lHVu/" data-instgrm-version="14"><a href="https://www.instagram.com/p/Db_sWT0lHVu/" target="_blank" rel="noopener">Invitación al XXIX Festival: ver en Instagram</a></blockquote>
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DeUjVmzx0Hu/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/DeUjVmzx0Hu/" target="_blank" rel="noopener">Taller de la maestra Carmen Ibarra Campo: ver en Instagram</a></blockquote>
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DezudjNGdKp/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DezudjNGdKp/" target="_blank" rel="noopener">Danza Juacar en el DLFest de Villanueva: ver en Instagram</a></blockquote>
+        </div>
+        <div class="botones"><a class="boton boton--linea" href="https://www.instagram.com/danza_juacar/?hl=es-la" target="_blank" rel="noopener">Seguir a @danza_juacar</a></div>
+      </div>
+    </section>
+
+    <section class="aliados ancho">
+      <h2>Aliados estratégicos</h2>
+      <ul>
+        <li><img src="https://i.ibb.co/80nFBrH/logo-uniguajira.jpg" alt="Universidad de La Guajira" loading="lazy"></li>
+        <li><img src="https://i.ibb.co/GvYHjTC/MINCULTURA.png" alt="Ministerio de Cultura" loading="lazy"></li>
+        <li>Pastoral Cultural, Parroquia San Agustín de Fonseca</li>
+        <li><img src="https://i.ibb.co/7zXw9BC/arton7-1.png" alt="Institución Educativa María Inmaculada de Fonseca" loading="lazy"></li>
+        <li>Institución Educativa María Inmaculada de Manaure</li>
+        <li><img src="https://i.ibb.co/pb97s5s/uribia.jpg" alt="Dirección de Cultura de Uribia" loading="lazy"></li>
+        <li><img src="https://i.ibb.co/ZdLxRpP/CANTILLO.jpg" alt="Cantillo Producciones" loading="lazy"></li>
+        <li><img src="https://i.ibb.co/7Y1Fx9G/ESTEREO.jpg" alt="Guajira Estéreo" loading="lazy"></li>
+        <li><img src="https://i.ibb.co/YDmmh4V/MANAURE.jpg" alt="Municipio de Manaure" loading="lazy"></li>
+        <li>Institución Educativa Eugenia Herrera de Matitas</li>
+        <li>Provisiones Camino Real</li>
+      </ul>
+    </section>
   </main>
-
-  <br />
-  <br />
-  <br />
-  <br />
-  <div style="background-color: #e51a1a; padding: 3rem 2rem; text-align: center; margin: 0;">
-    <h2 style="color: white; font-size: 2rem; font-family: verdana; margin-bottom: 1rem;">ACTIVIDADES 2026</h2>
-    <p style="color: white; font-size: 1.1rem; max-width: 800px; margin: 0 auto 2rem; line-height: 1.8;">
-      El XXIX Festival Internacional de Danza Itinerante por La Guajira, el IX Congreso Internacional de Danza y nueve encuentros más con la maestra Carmen Ibarra Campo.
-    </p>
-    <a href="html/actividades-2026.html" style="display: inline-block; background: white; color: #e51a1a; padding: 15px 30px; border-radius: 5px; font-weight: bold; text-decoration: none; font-size: 1.1rem;">VER ACTIVIDADES 2026</a>
-    <a href="html/actividades-2025.html" style="display: inline-block; margin: .5rem; border: 2px solid white; color: white; padding: 13px 28px; border-radius: 5px; font-weight: bold; text-decoration: none; font-size: 1.1rem;">VER ACTIVIDADES 2025</a>
-  </div>
-
-  <br />
-  <br />
-
-  <h2 class="textos-ritmo">ALIADOS ESTRATÉGICOS</h2>
-
-  <hr/>
-  <div class="slider">
-    <ul>
-      <!-- Uniguajira -->
-      <li class="imag"><img src="https://i.ibb.co/80nFBrH/logo-uniguajira.jpg" alt=""></li>
-      <!-- Ministerio de Cultura -->
-      <li class="imag"><img src="https://i.ibb.co/GvYHjTC/MINCULTURA.png" alt=""></li>
-      <!-- Fondo mixto
-      <li class="imag" ><img src="https://i.ibb.co/Fs21h4j/descarga.png" alt=""></li>-->
-      <!-- Parroquia fonseca-->
-      <li class="imag"><img src="https://i.ibb.co/ygJ93NX/2.png" alt=""></li>
-      <!-- 
-      <li class="imag"><img src="https://i.ibb.co/t44ZR1V/aujero.png" alt=""></li>-->
-      <!--Unidad distrital de deporte 
-      <li class="imag"><img src="https://i.ibb.co/6vyMqh3/iddgb.jpg" alt=""></li>-->
-
-
-
-<li class="imag"><img src="https://i.ibb.co/7zXw9BC/arton7-1.png" alt=""></li>
-<li class="imag"><img src="https://i.ibb.co/Bq7WYxd/inmaculadamanaure.png" alt=""></li>
-<li class="imag"><img src="https://i.ibb.co/pb97s5s/uribia.jpg" alt=""></li>
-      <li class="imag"><img src="https://i.ibb.co/ZdLxRpP/CANTILLO.jpg" alt=""></li>
- <li class="imag"><img src="https://i.ibb.co/7Y1Fx9G/ESTEREO.jpg" alt=""></li>
- <li class="imag"><img src="https://i.ibb.co/YDmmh4V/MANAURE.jpg" alt=""></li>
- <li class="imag"><img src="https://i.ibb.co/vzPBgGb/MATITA.png" alt=""></li>
- <li class="imag"><img src="https://i.ibb.co/Ypktf42/PROVISIONES.png" alt=""></li>
-    </ul>
-  </div>
 
   <!--Pie de la pagina-->
   <footer>
@@ -429,7 +171,7 @@
           </p>
         </div>
         <div class="redes">
-          <h1>SIGUENOS</h1>
+          <h1>SÍGUENOS</h1>
           <div class="fila">
             <a href="https://www.facebook.com/fundajuacar/" target="_blank"><img src="img/icono1.png"></a>
             <a href="https://www.facebook.com/fundajuacar/" target="_blank"><label> @fundajuacar</label></a>
@@ -483,194 +225,7 @@
 
   <script src="js/jquery-3.3.1.min.js"></script>
   <script src="js/main.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
-
-
-  <script>
-    const carouselItems = [
-      {src: "https://www.instagram.com/p/Db_sWT0lHVu/embed", text: "Invitación al XXIX Festival Internacional de Danza Itinerante por La Guajira."},
-      {src: "https://www.instagram.com/reel/Dc6haF8ThsT/embed", text: "Anuncio del festival en Riohacha, Mayapo y Manaure."},
-      {src: "https://www.instagram.com/reel/DdMmY4uT9hp/embed", text: "Preparativos del XXIX Festival."},
-      {src: "https://www.instagram.com/p/DcR1BtcOBk5/embed", text: "Anuncio del IX Congreso Internacional de Danza, 9 y 10 de octubre en El Molino y Villanueva."},
-      {src: "https://www.instagram.com/reel/DeUjVmzx0Hu/embed", text: "Taller formativo de la maestra Carmen Ibarra Campo."},
-      {src: "https://www.instagram.com/p/Def_JBREa2q/embed", text: "Circuito de festivales DLFest Colombia en La Guajira."},
-      {src: "https://www.instagram.com/p/DezudjNGdKp/embed", text: "Danza Juacar en el DLFest de Villanueva."},
-      {src: "https://www.instagram.com/reel/Df0RoCMTbz7/embed", text: "Fragmento de la presentación en Villanueva."},
-    ];
-
-    const carouselItems2 = [
-      {src: 'img/juacar-2026/septiembre-festival-itinerante/01.webp', text: 'XXIX Festival Internacional de Danza Itinerante por La Guajira.'},
-      {src: 'img/juacar-2026/septiembre-festival-itinerante/02.webp', text: 'XXIX Festival Internacional de Danza Itinerante por La Guajira, Manaure.'},
-      {src: 'img/juacar-2026/octubre-congreso-internacional-danza/01.webp', text: 'IX Congreso Internacional de Danza, El Molino y Villanueva.'},
-      {src: 'img/juacar-2026/octubre-congreso-internacional-danza/02.webp', text: 'Taller del IX Congreso Internacional de Danza.'},
-      {src: 'img/juacar-2026/octubre-convencion-sumerce-folklore/01.webp', text: 'Convención Sumercé Folklore, Facatativá.'},
-      {src: 'img/juacar-2026/noviembre-encuentro-torbellino/01.webp', text: 'Primer Encuentro Pedagógico del Torbellino Cundinamarqués, Tenjo.'},
-      {src: 'img/juacar-2026/septiembre-banquete-literario/02.webp', text: 'Banquete Literario y Encuentro de Escritores.'},
-      {src: 'img/juacar-2026/gala-danza-libre/01.webp', text: 'Gala de Danza Libre.'},
-      {src: 'img/juacar-2026/gala-danza-libre/02.webp', text: 'Gala de Danza Libre.'},
-      {src: 'img/juacar-2026/mayo-fundacion-nueva-vida/01.webp', text: 'Fundación Nueva Vida.'},
-      {src: 'img/juacar-2026/mayo-fundacion-nueva-vida/02.webp', text: 'Fundación Nueva Vida.'},
-      {src: 'img/juacar-2026/marzo-shelda-mercado/02.webp', text: 'Shelda Mercado, reina de La Guajira.'},
-      {src: 'img/juacar-2026/marzo-conversatorio-gary-julio-escudero/01.webp', text: 'Conversatorio sobre Gary Julio Escudero.'},
-    ];
-
-    function createInfiniteCarouselItem(src, text) {
-      return `
-        <li class="card">
-          <div class="iframe-container" data-src="${src}">
-            <!-- Placeholder content -->
-          </div>
-          <div class="card-body">
-            ${text} 
-          </div>
-        </li>
-      `;
-    }
-
-    function createBootstrapCarouselItem(src, text, index) {
-      return `
-        <div class="carousel-item ${index === 0 ? 'active' : ''}">
-          <div class="iframe-container">
-            <img src="${src}" loading="lazy" alt="Imagen del carousel ${index + 1}">
-          </div>
-          <div class="carousel-caption">
-            <p>${text}</p>
-          </div>
-        </div>
-      `;
-    }
-
-    function populateInfiniteCarousel() {
-      const carousel = document.querySelector('.carousel');
-      carouselItems.forEach(item => {
-        carousel.innerHTML += createInfiniteCarouselItem(item.src, item.text);
-      });
-    }
-
-    function populateBootstrapCarousel() {
-      const carouselInner = document.querySelector('.carousel-inner');
-      const carouselIndicators = document.querySelector('.carousel-indicators');
-
-      carouselItems2.forEach((item, index) => {
-        carouselInner.innerHTML += createBootstrapCarouselItem(item.src, item.text, index);
-        carouselIndicators.innerHTML += `
-          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="${index}" class="${index === 0 ? 'active' : ''}" aria-current="${index === 0 ? 'true' : 'false'}" aria-label="Slide ${index + 1}"></button>
-        `;
-      });
-    }
-
-    function handleLeftClick() {
-      const carousel = document.querySelector('.carousel');
-      const firstCardWidth = carousel.querySelector('.card').offsetWidth;
-      carousel.scrollTo({
-        left: carousel.scrollLeft - firstCardWidth,
-        behavior: 'smooth'
-      });
-    }
-
-    function handleRightClick() {
-      const carousel = document.querySelector('.carousel');
-      const firstCardWidth = carousel.querySelector('.card').offsetWidth;
-      carousel.scrollTo({
-        left: carousel.scrollLeft + firstCardWidth,
-        behavior: 'smooth'
-      });
-    }
-
-    function setupInfiniteCarousel() {
-      const carousel = document.querySelector('.carousel');
-      const firstCardWidth = carousel.querySelector('.card').offsetWidth;
-      const carouselChildren = [...carousel.children];
-      const leftButton = document.getElementById('left');
-      const rightButton = document.getElementById('right');
-
-      let isDragging = false, startX, startScrollLeft;
-      
-      const handleDragStart = (e) => {
-        isDragging = true;
-        startX = e.pageX || e.touches[0].pageX;
-        startScrollLeft = carousel.scrollLeft;
-      };
-
-      const handleDragging = (e) => {
-        if (!isDragging) return;
-        e.preventDefault();
-        const x = e.pageX || e.touches[0].pageX;
-        const distance = x - startX;
-        carousel.scrollLeft = startScrollLeft - distance;
-      };
-
-      const handleDragStop = () => {
-        isDragging = false;
-      };
-
-      const infiniteScroll = () => {
-        if (carousel.scrollLeft === 0) {
-          carousel.classList.add('no-transition');
-          carousel.scrollLeft = carousel.scrollWidth - (2 * carousel.offsetWidth);
-          carousel.classList.remove('no-transition');
-        } else if (Math.ceil(carousel.scrollLeft) === carousel.scrollWidth - carousel.offsetWidth) {
-          carousel.classList.add('no-transition');
-          carousel.scrollLeft = carousel.offsetWidth;
-          carousel.classList.remove('no-transition');
-        }
-      };
-
-      carousel.addEventListener('mousedown', handleDragStart);
-      carousel.addEventListener('touchstart', handleDragStart);
-      document.addEventListener('mousemove', handleDragging);
-      carousel.addEventListener('touchmove', handleDragging);
-      document.addEventListener('mouseup', handleDragStop);
-      carousel.addEventListener('touchend', handleDragStop);
-      carousel.addEventListener('scroll', infiniteScroll);
-
-      // Añadir event listeners para los botones de navegación
-      leftButton.addEventListener('click', handleLeftClick);
-      rightButton.addEventListener('click', handleRightClick);
-
-      carouselChildren.slice(-1).forEach(card => {
-        carousel.insertAdjacentHTML('afterbegin', card.outerHTML);
-      });
-
-      carouselChildren.slice(0, 1).forEach(card => {
-        carousel.insertAdjacentHTML('beforeend', card.outerHTML);
-      });
-    }
-
-    function lazyLoadIframes() {
-      const iframeContainers = document.querySelectorAll('.iframe-container[data-src]');
-      
-      const options = {
-        root: null,
-        rootMargin: '0px',
-        threshold: 0.1
-      };
-
-      const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const container = entry.target;
-            const src = container.getAttribute('data-src');
-            container.innerHTML = `<iframe src="${src}" frameborder="0" scrolling="no" allowtransparency="true"></iframe>`;
-            container.removeAttribute('data-src');
-            observer.unobserve(container);
-          }
-        });
-      }, options);
-
-      iframeContainers.forEach(container => {
-        observer.observe(container);
-      });
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-      populateInfiniteCarousel();
-      populateBootstrapCarousel();
-      setupInfiniteCarousel();
-      lazyLoadIframes();
-    });
-  </script>
+  <script src="js/actividades-2026.js"></script>
 </body>
 
 </html>
