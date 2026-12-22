@@ -40,7 +40,7 @@ footer a { color: inherit; }
 .pollera svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .pollera g { transform-origin: 50% 50%; animation: giro 1.8s cubic-bezier(.16, .8, .24, 1) both; }
 .pollera g:nth-child(even) { animation-name: giro-contrario; }
-.pollera img { position: absolute; inset: 14%; width: 72%; height: 72%; object-fit: cover; object-position: 50% 58%; border-radius: 50%; }
+.pollera img { position: absolute; inset: 14%; width: 72%; height: 72%; object-fit: cover; object-position: 50% 52%; border-radius: 50%; }
 @keyframes giro { from { transform: rotate(-150deg) scale(.72); } }
 @keyframes giro-contrario { from { transform: rotate(110deg) scale(.72); } }
 /* Borde de volantes al pie de la portada */
