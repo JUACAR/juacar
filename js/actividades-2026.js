@@ -22,13 +22,11 @@
   var visor = document.querySelector('.a26-visor');
   var fotos = Array.prototype.slice.call(document.querySelectorAll('.a26-galeria button'));
   if (!visor || !fotos.length) return;
-  var imagen = visor.querySelector('img'), pie = visor.querySelector('p'), actual = 0;
+  var imagen = visor.querySelector('img'), actual = 0;
   function mostrar(i) {
     actual = (i + fotos.length) % fotos.length;
-    var alt = fotos[actual].querySelector('img').alt;
     imagen.src = fotos[actual].dataset.grande;
-    imagen.alt = alt;
-    pie.textContent = alt + ' (' + (actual + 1) + ' de ' + fotos.length + ')';
+    imagen.alt = fotos[actual].querySelector('img').alt;
   }
   fotos.forEach(function (f, i) { f.addEventListener('click', function () { mostrar(i); visor.showModal(); }); });
   visor.querySelector('.a26-visor__cerrar').addEventListener('click', function () { visor.close(); });
